@@ -1,37 +1,27 @@
 # SEC321L - Lab 14: Project Defense
 
-## Course
-Software Construction Lab (Java) - Fall 2026
+## Library Management System
 
-## Project
-Library Management System
+**Course:** Software Construction Lab (Java)  
+**Semester:** Fall 2026
 
-## Lab Objectives
-- Demonstrate the Library Management System.
-- Perform book addition, issuing, and returning.
-- Execute automated tests using JUnit.
-- Present Git version-control history.
-- Explain software design and testing decisions.
-
-## Technologies Used
+## Technologies
 - Java 17
 - Apache Maven
 - JUnit 5
 - Git and GitHub
-- Visual Studio Code
 
-## Practical Evidence
-The `screenshots` folder contains:
-1. Maven build success.
-2. JUnit test execution results.
-3. Library Management System console demonstration.
-4. Git commit history.
+## Project Features
+- Add books
+- Issue books
+- Return books
+- Calculate overdue fines
 
-## Source Code
-The `src` folder is reserved for the final project source code.
+## Testing
+JUnit test results: 5 tests passed, 0 failures, 0 errors.
 
-## Documentation
-The `documentation` folder is reserved for the completed lab manual and related documents.
+## Evidence
+See the `screenshots` folder for build, testing, application execution, and Git history screenshots.
 
-## GitHub Repository
+## Repository
 https://github.com/Hafsakhan01/SEC321L-Lab14-Project-Defense
